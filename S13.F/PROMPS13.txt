@@ -1,0 +1,9 @@
+-Te voy a pasar un codigo que tengo en python y ejecutado en visual studio.
+-Este trabajo es grupal y tengo que añadir mejoras de la parte que implemente yo. Que es esta:
+-Tengo en mente añadir estas mejoras:
+  1)Incluir el conteo de archivos ocultos o de sistema (opcional):
+  2)Distinguir entre carpetas vacías y carpetas con contenido:
+  3)Detectar y contar archivos duplicados:
+  4)Arreglar los docs string ya que los puse mal.
+
+-Dentro de lo posible no modifiques nada que este fuera de mi parte y si lo haces explícamelo.

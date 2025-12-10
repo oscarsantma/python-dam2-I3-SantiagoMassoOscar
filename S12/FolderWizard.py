@@ -324,6 +324,7 @@ class FolderWizardApp:
             # Contar archivos ignorando desktop.ini y opcionalmente otros .ini para visualización
             num_archivos = len([f for f in Path(self.folder_path).iterdir() 
                                 if f.is_file() and f.name.lower() != "desktop.ini" and f.suffix.lower() != ".ini"])
+            
             # Contar carpetas normalmente
             num_carpetas = len([f for f in Path(self.folder_path).iterdir() if f.is_dir()])
 
